@@ -1,0 +1,16 @@
+# Node.js dependencies
+/node_modules/
+
+# Lock file (optional: keep if you want exact versions tracked)
+/package-lock.json
+
+# Environment files (security)
+/database/*.env
+.env
+
+# OS-specific / iCloud sync issues
+.DS_Store
+*.icloud
+
+# Logs
+*.log
